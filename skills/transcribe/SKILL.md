@@ -4,9 +4,11 @@ description: Transcribe a public video or audio link into timestamped text, then
 
 # Transcribe a video or audio link
 
-Use the `justtranscribe` MCP tools. If they are not available yet, the user
-has not signed in: tell them to run `/mcp`, pick `justtranscribe` and sign in
-with their JustTranscribe account (a free account works, no card).
+Use the `justtranscribe` MCP tools. They connect to the hosted server at
+https://justtranscribe.ai/api/mcp. The first time, Claude Code opens a
+browser window to sign in to JustTranscribe (a free account works); no API
+key is needed. If the tools are missing, ask the user to run `/mcp` and
+authenticate the `justtranscribe` server.
 
 ## How to do it
 
@@ -23,11 +25,13 @@ with their JustTranscribe account (a free account works, no card).
 
 ## Facts to be honest about
 
-- Public links only. Private, unlisted-with-login videos and live streams
+- Public links only. Private videos, videos behind a login and live streams
   cannot be fetched — say so and suggest uploading the file at
   justtranscribe.ai instead. File upload is not available over MCP.
-- Up to 150 minutes per recording. Free-beta limits: 3 new transcripts per
-  hour, one processing at a time.
+- Free plan: 2 new transcripts every 24 hours and the first 60 minutes of
+  each file. Pro (US$4.99 a month) has no daily limit and transcribes whole
+  files up to 300 minutes. When a limit is reached, the tool's message says
+  so and links to the plan page; pass that on instead of retrying.
 - The language is detected automatically (Spanish, English, Portuguese and
   dozens more). Transcripts of clear audio are close to final; noisy or
   overlapping speech needs a read-through — treat it as a working draft.

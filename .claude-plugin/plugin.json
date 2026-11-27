@@ -1,7 +1,7 @@
 {
   "name": "justtranscribe",
-  "description": "Transcribe public videos and audio (YouTube, TikTok, Instagram, Facebook, Pinterest, Google Drive) into accurate, timestamped text, then summarize, translate or export SRT/VTT subtitles without leaving Claude Code.",
-  "version": "0.2.0",
+  "description": "Transcribe public videos and audio (YouTube, TikTok, Instagram, Facebook, Pinterest, Google Drive) into timestamped text with speaker labels in 59 languages, then summarize, translate or export SRT/VTT subtitles. Connects to the hosted JustTranscribe server and signs you in with OAuth; no API key to paste.",
+  "version": "0.2.1",
   "author": {
     "name": "Bramonti Ventures",
     "url": "https://justtranscribe.ai"
