@@ -1,12 +1,13 @@
 {
   "name": "justtranscribe",
   "description": "Transcribe public videos and audio (YouTube, TikTok, Instagram, Facebook, Pinterest, Google Drive) into timestamped text with speaker labels in 59 languages, then summarize, translate or export SRT/VTT subtitles. Connects to the hosted JustTranscribe server and signs you in with OAuth; no API key to paste.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": {
-    "name": "Bramonti Ventures",
+    "name": "JustTranscribe",
     "url": "https://justtranscribe.ai"
   },
   "homepage": "https://justtranscribe.ai/mcp",
+  "privacyPolicyUrl": "https://justtranscribe.ai/privacy",
   "repository": "https://github.com/bramontiventures/justtranscribe-claude-plugin",
   "license": "MIT",
   "keywords": [
