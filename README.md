@@ -26,7 +26,7 @@ JustTranscribe; a free account works.
 ## Plans
 
 Free: 2 new transcripts every 24 hours and the first 60 minutes of each
-recording. Pro (US$4.99 a month): no daily limit, whole recordings up to
+recording. Pro (4.99 US dollars a month): no daily limit, whole recordings up to
 300 minutes.
 
 ## Contact

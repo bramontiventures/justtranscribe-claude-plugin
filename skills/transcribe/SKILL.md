@@ -40,7 +40,7 @@ turn, because that call waits too. Then continue as above.
   the recording on the JustTranscribe website instead, where it joins the
   library.
 - Free plan: 2 new transcripts every 24 hours and the first 60 minutes of
-  each recording. Pro (US$4.99 a month) has no daily limit and transcribes
+  each recording. Pro (4.99 US dollars a month) has no daily limit and transcribes
   whole recordings up to 300 minutes. When a limit is reached the tool's
   message says so; pass it on instead of retrying.
 - The language is detected automatically (Spanish, English, Portuguese and
