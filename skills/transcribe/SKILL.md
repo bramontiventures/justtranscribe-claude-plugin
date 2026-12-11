@@ -31,6 +31,11 @@ turn, because that call waits too. Then continue as above.
 
 ## Rules
 
+- The tools never record audio or join calls; they only work with
+  recordings the user already has. If the user wants to transcribe a
+  recording of other people and it is not clear those people knew they
+  were being recorded, remind the user that the people in it must be told
+  they are being recorded and transcribed, and do not help hide that.
 - Keep the words exactly as returned. It is a machine transcript and the
   user may be quoting it, so never silently change the wording. Quote
   lines with their timestamps so the user can check them.

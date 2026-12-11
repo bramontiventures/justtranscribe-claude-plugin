@@ -1,7 +1,7 @@
 {
   "name": "justtranscribe",
-  "description": "Bring your spoken recordings into Claude as text: interviews, classes, meetings, voice notes and talks, transcribed with timestamps and speaker labels in 59 languages. Read, search, quote and export the transcripts in your JustTranscribe library, or transcribe a public audio or video link. Then summarize, translate or export SRT/VTT subtitles. Hosted server with OAuth sign-in; no API key to paste.",
-  "version": "0.3.3",
+  "description": "Bring your spoken recordings into Claude as text: interviews, classes, meetings, voice notes and talks, transcribed with timestamps and speaker labels in 59 languages. Read, search, quote and export the transcripts in your JustTranscribe library, or transcribe a public audio or video recording. Then summarize, translate or export SRT/VTT subtitles. The plugin does not record anything itself; it works only with recordings you already have. When a recording includes other people, they must know they are being recorded and transcribed. Hosted server with sign-in; no API key to paste.",
+  "version": "0.3.4",
   "author": {
     "name": "Bramonti Ventures",
     "url": "https://justtranscribe.ai"

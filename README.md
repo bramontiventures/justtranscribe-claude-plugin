@@ -14,6 +14,14 @@ The plugin connects to the hosted JustTranscribe server. Nothing runs on
 your computer. The first time you use it, Claude asks you to sign in to
 JustTranscribe; a free account works.
 
+## Consent
+
+The plugin never records audio or joins calls; it only works with
+recordings you already have. Transcribe only recordings you have the right
+to use. When a recording includes other people (an interview, a class, a
+meeting), they must know they are being recorded and transcribed: tell
+them before you record, as the law where you are may require.
+
 ## What's included
 
 - The justtranscribe server, hosted by JustTranscribe, with these tools:
