@@ -1,7 +1,7 @@
 {
   "name": "justtranscribe",
   "description": "Bring your spoken recordings into Claude as text: interviews, classes, meetings, voice notes and talks, transcribed with timestamps and speaker labels in 59 languages. Read, search, quote and export the transcripts in your JustTranscribe library, or transcribe a public audio or video link. Then summarize, translate or export SRT/VTT subtitles. Hosted server with OAuth sign-in; no API key to paste.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": {
     "name": "JustTranscribe",
     "url": "https://justtranscribe.ai"
